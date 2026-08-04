@@ -1,0 +1,12 @@
+{
+  "name": "mongodb-college-practice",
+  "version": "1.0.0",
+  "description": "MongoDB CRUD, aggregation, indexing, and Mongoose practice project",
+  "main": "mongoose_student.js",
+  "scripts": {
+    "start": "node mongoose_student.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.5.0"
+  }
+}
